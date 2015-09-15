@@ -13,3 +13,27 @@
 | registerClass(className, cls) | Used to manually register a class constructed by hand |
 | unload() | Destroy all instances and Classes |
 
+Uses:
+
+{code:javascript}
+
+Class.extend("NewClass1", {
+
+    initialize: function(a,b,c) {
+        console.log("NewClass1: class " + this.className + " instantiated. " + " extends from " + this.classChain);
+        console.log(a,b,c);
+    }
+});
+
+Class.extend("NewClass2", {
+
+    initialize: Class.ascend(function initialize(a,b,c) {
+        alert("NewClass2: class " + this.className + " instantiated. " + " extends from " + this.classChain);
+    })
+
+});
+
+var instance1 = new NewClass1(1,2,3);
+var instance2 = new NewClass2(1,2,3);
+
+{code}
