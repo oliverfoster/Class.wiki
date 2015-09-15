@@ -27,7 +27,7 @@ Class.extend("NewClass1", {
 
 });
 
-Class.extend("NewClass2", {
+NewClass1.extend("NewClass2", {
 
     initialize: Class.ascend(function initialize(a,b,c) {
         alert("NewClass2: class " + this.className + " instantiated. " + " extends from " + this.classChain);
