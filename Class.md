@@ -15,7 +15,8 @@
 
 Uses:
 
-{code:javascript}
+
+```javascript
 
 Class.extend("NewClass1", {
 
@@ -36,4 +37,4 @@ Class.extend("NewClass2", {
 var instance1 = new NewClass1(1,2,3);
 var instance2 = new NewClass2(1,2,3);
 
-{code}
+```
