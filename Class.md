@@ -24,6 +24,7 @@ Class.extend("NewClass1", {
         console.log("NewClass1: class " + this.className + " instantiated. " + " extends from " + this.classChain);
         console.log(a,b,c);
     }
+
 });
 
 Class.extend("NewClass2", {
