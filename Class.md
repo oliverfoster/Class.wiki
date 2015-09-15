@@ -6,7 +6,7 @@
 | parents(instance)  | Returns all instance prototypes / Classes in extend order |
 | parent(instance)  | Returns immediate instance prototype / Class |
 | getInstance(instanceUID) | Returns instance by uid |
-| removeInstance(instanceUID | Removes instance from instance register |
+| removeInstance(instanceUID) | Removes instance from instance register |
 | getClass(className) | Returns class by name |
 | getClassesOf(className, absoluteOnly) | Returns all Classes with(absoluteOnly=false)/of(absoluteOnly=true) this className |
 | getInstancesOf(className, absoluteOnly) | Returns all instances with(absoluteOnly=false)/of(absoluteOnly=true) this className |
